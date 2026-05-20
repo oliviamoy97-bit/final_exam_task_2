@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="MARC21slim2English.xsl"?>
+<record xmlns="http://www.loc.gov/MARC21/slim" xmlns:zs="http://docs.oasis-open.org/ns/search-ws/sruResponse">
+  <leader>01848ckd a22004333a 4500</leader>
+  <controlfield tag="001">21644130</controlfield>
+  <controlfield tag="005">20250607102551.7</controlfield>
+  <controlfield tag="007">cr |||||||||||</controlfield>
+  <controlfield tag="007">ki c||</controlfield>
+  <controlfield tag="008">200708s2004    xxunnn       |    kneng  </controlfield>
+  <datafield ind1=" " ind2=" " tag="035">
+    <subfield code="a">21644130</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="906">
+    <subfield code="a">0</subfield>
+    <subfield code="b">cbc</subfield>
+    <subfield code="c">orignew</subfield>
+    <subfield code="d">u</subfield>
+    <subfield code="e">ncip</subfield>
+    <subfield code="f">20</subfield>
+    <subfield code="g">y-printpho</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="955">
+    <subfield code="a">pnpi qw26 2020-07</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="010">
+    <subfield code="a">  2020701431</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="037">
+    <subfield code="a">LC-DIG-vrg-08640</subfield>
+    <subfield code="b">DLC</subfield>
+    <subfield code="c">(digital file from original)</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="040">
+    <subfield code="a">DLC</subfield>
+    <subfield code="b">eng</subfield>
+    <subfield code="c">DLC</subfield>
+    <subfield code="e">dcrmg</subfield>
+  </datafield>
+  <datafield ind1="0" ind2="0" tag="050">
+    <subfield code="a">LC-DIG-vrg-</subfield>
+    <subfield code="b">08640</subfield>
+  </datafield>
+  <datafield ind1="1" ind2=" " tag="100">
+    <subfield code="a">Vergara, Camilo J.,</subfield>
+    <subfield code="e">photographer.</subfield>
+  </datafield>
+  <datafield ind1="1" ind2="0" tag="245">
+    <subfield code="a">W approaching Queens Plaza, Queens, 2004</subfield>
+    <subfield code="h">[graphic].</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="260">
+    <subfield code="c">2004.</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="300">
+    <subfield code="a">1 photograph :</subfield>
+    <subfield code="b">color.</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="336">
+    <subfield code="a">still image</subfield>
+    <subfield code="b">sti</subfield>
+    <subfield code="2">rdacontent</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="337">
+    <subfield code="a">computer</subfield>
+    <subfield code="b">c</subfield>
+    <subfield code="2">rdamedia</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="338">
+    <subfield code="a">online resource</subfield>
+    <subfield code="b">cr</subfield>
+    <subfield code="2">rdacarrier</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="500">
+    <subfield code="a">Title, date, and keywords based on information provided by photographer.</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="500">
+    <subfield code="a">Digital image provided by Camilo Vergara to represent his original 35mm slide.</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="540">
+    <subfield code="a">Publication may be restricted. For information see: "Camilo Vergara...,"</subfield>
+    <subfield code="u">https://hdl.loc.gov/loc.pnp/res.619.verg</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="541">
+    <subfield code="c">Purchase;</subfield>
+    <subfield code="a">Camilo J. Vergara;</subfield>
+    <subfield code="d">2014;</subfield>
+    <subfield code="e">(DLC/PP-2014:143)</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="580">
+    <subfield code="a">Forms part of the Vergara Photograph Collection (Library of Congress).</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="653">
+    <subfield code="a">Skyscrapers</subfield>
+    <subfield code="a">Subway</subfield>
+  </datafield>
+  <datafield ind1=" " ind2="7" tag="655">
+    <subfield code="a">Photographs</subfield>
+    <subfield code="x">Color</subfield>
+    <subfield code="y">2000-2010.</subfield>
+    <subfield code="2">gmgpc</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="662">
+    <subfield code="a">United States</subfield>
+    <subfield code="b">New York (State)</subfield>
+    <subfield code="d">New York</subfield>
+    <subfield code="f">Queens.</subfield>
+    <subfield code="2">local</subfield>
+  </datafield>
+  <datafield ind1="0" ind2=" " tag="773">
+    <subfield code="a">Vergara, Camilo J.</subfield>
+    <subfield code="t">Vergara Photograph Collection.</subfield>
+    <subfield code="w">(DLC) 2014647417</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="852">
+    <subfield code="a">Library of Congress</subfield>
+    <subfield code="b">Prints and Photographs Division</subfield>
+    <subfield code="e">Washington, D.C. 20540 USA</subfield>
+    <subfield code="n">dcu</subfield>
+    <subfield code="u">https://hdl.loc.gov/loc.pnp/pp.print</subfield>
+  </datafield>
+  <datafield ind1="4" ind2="1" tag="856">
+    <subfield code="3">digital file from original</subfield>
+    <subfield code="d">vrg</subfield>
+    <subfield code="f">08640</subfield>
+    <subfield code="q">p</subfield>
+    <subfield code="u">https://hdl.loc.gov/loc.pnp/vrg.08640</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="952">
+    <subfield code="a">Temp. note: Batch 2.</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="985">
+    <subfield code="a">pp/vrg</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="985">
+    <subfield code="a">pp/diof</subfield>
+  </datafield>
+  <datafield ind1=" " ind2=" " tag="991">
+    <subfield code="b">c-P&amp;P</subfield>
+    <subfield code="m">(ONLINE)</subfield>
+  </datafield>
+</record>
